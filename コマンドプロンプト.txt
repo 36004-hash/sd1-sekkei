@@ -1,0 +1,41 @@
+コマンドプロンプト
+
+cd Desktop
+
+
+cd 36004_EnokiutiTubasa
+
+
+dir
+中のファイル見る
+
+git status
+
+
+git add .
+ドットの後ろにファイル名を入れれる
+
+git commid -m （やったことを入力）
+
+
+git log --oneline
+一秒でログ出しますよ
+
+git config user.name sukonbu
+
+
+config user.email 36004@iwaki-cc.jp
+
+
+git restore 
+更新をリセット
+
+
+git restore --staged (ファイル名.md)
+
+
+git reset --soft HEAD~
+コミットをなかったことにする（～は何個戻すか）
+
+git rm --cached (ファイル名.md)
+外す
