@@ -12,7 +12,7 @@ dir
 git status
 
 
-git add .
+git add . 
 ドットの後ろにファイル名を入れれる
 
 git commid -m （やったことを入力）
@@ -39,3 +39,18 @@ git reset --soft HEAD~
 
 git rm --cached (ファイル名.md)
 外す
+
+git commit -m jikosyoukai.md削除 .gitignore新規作成
+
+
+git remote add origin http://アカウント名/github.com/なんちゃらかんちゃら
+
+
+git remote add origin
+
+
+git branch -M main
+手元の枝をmasterからmainに変更する
+
+git push -u origin main
+ネットに挙げる
